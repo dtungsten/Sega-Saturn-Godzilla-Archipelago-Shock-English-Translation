@@ -1,0 +1,624 @@
+Godzilla manual English
+Pg. 3
+Thank you very much for purchasing the Sega Saturn exclusive
+"Godzilla Archipelago Shock™."
+Before starting the game, please be sure to read this instruction manual.
+
+CONTENTS
+
+Story  . . . . . . . . . . . . . . . . 4
+Reading the Screen . . . . . . . . . . 6
+Controls . . . . . . . . . . . . . . . 8
+Starting the Game . . . . . . . . . . 10
+How to Play . . . . . . . . . . . . . 12
+Using the Main Commands . . . . . . . 13
+Using the Sub-Commands  . . . . . . . 17
+Using the Environment Settings  . . . 21
+Reading the Status Screen . . . . . . 23
+Monster Profiles  . . . . . . . . . . 24
+Weapon Profiles . . . . . . . . . . . 26
+Character Profiles  . . . . . . . . . 28
+Strategy Guide  . . . . . . . . . . . 29
+
+This game supports memory backup. It uses 5 [blocks] of capacity.
+For how to save, please see page 21.
+
+Pg. 4
+Story
+
+Pg. 5
+ In 1954, an incident occurred on Otojima in the Pacific Ocean, and an
+investigation team was dispatched to the site. According to the islanders,
+the incident was caused by the legendary monster "Gojira" (Gojira).
+Dr. Yamane, an authority on paleontology, discovers a trilobite that had
+been exposed to a large amount of radiation. The doctor says the legendary
+monster, too, is a survivor from the Jurassic period like this trilobite,
+awakened by the effects of the hydrogen bomb test conducted the previous
+year at nearby Bikini Atoll, and names the monster "Godzilla."
+
+ The capital is attacked by Godzilla and suffers devastating damage. At the
+same time, the renowned scientist Dr. Serizawa accidentally invents the
+Oxygen Destroyer, which could become a dreadful murder weapon. Persuaded
+by those involved who could not bear the devastation of the capital, and
+tormented by his own sin, the doctor resolves to develop the Oxygen
+Destroyer for use against Godzilla. The operation succeeds, but Dr.
+Serizawa takes his own life, and the method of manufacturing the Oxygen
+Destroyer is sealed in eternal darkness.
+
+ Yet the threat had not gone away. Godzilla and other ferocious monsters
+began landing one after another on the Japanese archipelago. In response,
+the government decides to organize a defense organization, "G-Force," and
+have it repel them.
+
+Can G-Force save the Japanese archipelago from destruction!?
+
+Pg. 6
+Reading the Screen
+
+カーソル — Cursor
+レーダー — Radar
+
+1. Unit Destruction Rate
+Displays the total destruction rate of all friendly units on the map.
+It drops when they are attacked, and if it falls below 25%, it's game over.
+
+2. Building Destruction Rate
+Displays the total destruction rate of all buildings on the map.
+It drops when they are attacked, and if it falls below 25%, it's game over.
+
+3. Terrain Defense Rate
+Displays the defense rate of the location the cursor is currently pointing at.
+The higher the number, the less damage a unit being attacked on that location takes.
+
+Pg. 7
+The following is displayed when you place the cursor on a unit.
+
+4. Unit Types
+There are the following types of units.
+
+PLU: Friendly units the player can control
+NPU: Friendly units the player cannot control (only assist commands can be set)
+ENU: Enemy units
+
+5. Unit Durability
+It decreases when attacked, and when it reaches 0 the unit becomes unusable.
+Units in combat with an enemy monster display their durability on screen even when the cursor is not on them.
+
+* Tank units can be recovered with the support of the "Repair Vehicle."
+
+6. Unit Remaining Ammo (for monsters, remaining energy)
+It decreases when attacking, and when it reaches 0 the unit cannot attack.
+It recovers gradually over time.
+
+* Tank units can recover quickly with the support of the "Supply Vehicle."
+
+Pg. 8
+Controls
+
+This game is for 1 player. Connect the Control Pad
+to Control Port 1 on the console.
+
+* Button settings can be changed in "System" under
+Environment Settings on page 22.
+
+Control Pad
+Directional Button
+L Button
+R Button
+X Button
+Y Button
+Z Button
+C Button
+B Button
+A Button
+Start Button
+
+Pg. 9
+Start Button: Game Start / Pause
+Directional Button: Move Cursor / Select Menu
+A Button: Select Another PLU Unit
+B Button: Cancel / Show Sub-Commands / Close
+C Button: Confirm / Advance / Show Main Commands
+          (when the cursor is on a unit)
+X Button: Show Unit List Screen (page 22)
+Y Button: Status Screen (page 23)
+Z Button: Victory Conditions (page 22)
+
+* The L and R buttons are not used.
+
+Shuttle Mouse
+
+B Button
+A Button
+Start Button
+C Button
+
+This game can also be played with the separately sold Shuttle Mouse.
+
+Start Button: Game Start / Pause
+C Button: Select Another PLU Unit
+B Button: Cancel / Show Sub-Commands / Close
+A Button: Confirm / Advance / Show Main Commands (when the cursor is on a unit)
+
+* Cursor movement / menu selection is done by moving the Shuttle Mouse up, down, left, and right.
+
+Pg. 10
+How to Start the Game
+
+Press the Start button on the demo screen to switch
+to the title screen.
+
+Title Screen
+Press the Start button to display the Mode Select screen.
+
+[ TITLE SCREEN ]
+(caption) Title Screen
+
+Pg. 11
+Mode Select Screen
+
+Select with up/down on the directional button, and confirm with the C button.
+
+Story Mode: Play along the story.
+Map Mode: Switches to the Scenario Select screen, where you can choose from
+           original maps and play.
+Load: Continue from where you left off. (Story Mode only)
+System: Change button settings in Environment Settings, and turn in-game
+        BGM and SE ON/OFF.
+        * See page 22 for details.
+
+Scenario Select Screen
+
+Select the scenario you want to start with up/down on the directional button,
+and confirm with the C button.
+Once confirmed, it switches to the Strategy Meeting screen.
+
+Strategy Meeting Screen
+
+The G-Force commander explains the features of each map and the monsters
+and weapons that will appear.
+Press the Start button to switch to the game screen, and the operation begins.
+
+Screen 1
+Story Mode
+Map Mode
+Load
+Syatem
+Mode Select Screen
+
+Screen 2
+Kaminari Plain
+Mugen Bridge
+Mesh Pier
+Ikigaoka
+Kasumi Strait
+Scenario Select Screen
+
+Screen 3
+Operation Area   Osaka
+
+Director Tōgō:
+As you gentlemen have no doubt already heard…
+Strategy Meeting Screen
+
+Pg. 12
+No Turns
+This game has no turns. You can use commands whenever you like, on any unit you like, as much as you like.
+
+Time — Time Progresses in Real Time
+Time progresses in real time, so when you want time to think, use the sub-command Command's "Manual" (page 20).
+
+Units and Headquarters
+G-Force has PLU units that you control and NPU units that the computer controls (there may be multiple NPU units). Each unit is under the command of its captain, and if the headquarters where the captain is is destroyed, then for NPU units the units under command become unable to act, and for PLU units it's game over.
+
+Ending
+It changes depending on the destruction rate and clear time when you clear the map.
+
+Pg.13
+Using the Main Commands
+
+On the game screen, put the cursor on the unit you want to operate and press the C button to display the main commands.
+Select the main command you want to use with up/down on the directional button, and confirm with the C button.
+
+* When further commands are displayed, select with up/down on the directional button and confirm with the C button.
+
+Move (Move)
+Attack (Atk)
+Intercept (Intc)
+Bearing (Posn)
+Aid (Asst)
+Performance (Perf)
+
+Support (Supt)
+
+* Support is a command only for the following support units:
+Repair Vehicle, Supply Vehicle, Radar Vehicle
+
+Pg. 14
+Move
+
+Moves a unit. When you select this command, a plate is displayed.
+Select the destination with the directional button and confirm with the C button, and the unit moves.
+
+This game has no limit on movement range.
+
+Attack
+
+Attacks an enemy unit. When you select this command, the site and attack methods are displayed.
+Once you choose the attack method and the unit you want to attack, it attacks that unit.
+
+The attackable range differs by attack method.
+
+Some units do not display an attack method.
+
+Intercept
+
+Puts a unit into intercept posture.
+
+When you select this command, it enters standby, and automatically attacks when an enemy enters the attackable range.
+
+Pg. 15
+Bearing
+
+Adjusts the unit's facing (8 directions). When you select this command, a plate is displayed in 8 directions.
+Select with up/down/left/right/diagonal on the directional button and confirm with the C button, and the unit changes facing.
+
+A unit takes more damage when attacked from a direction other than its front.
+
+Aid (Tank units only. NPU can also be set)
+
+A command to receive support from support units.
+When you select this command, the support units are displayed as shown on the right.
+When the display is set to ON, they become the support targets of each support unit, and PLU support units can resupply via "Support" (page 16).
+
+NPU support units, when the support-target display is ON, automatically approach and resupply.
+
+Some support units do not appear depending on the map.
+
+Using the Main Commands
+
+Bearing
+
+Aid
+
+Repair Vehicle ON
+Supply Vehicle ON
+Radar Vehicle  OFF
+
+Pg. 16
+Using the Main Commands
+
+Performance (for enemies: estimated capability)
+The status screen is displayed. See page 23 for details.
+
+Support (support units only)
+Restores other units' durability and resupplies their ammunition. When you select this command, units within support range whose "Aid" is set to ON are displayed. Select the unit you want to support with the directional buttons and confirm with the C button; the unit then approaches the selected unit and performs the resupply.
+
+Pg. 17
+Using the Sub-Commands
+
+Press the B button on the game screen to display the sub-commands. Select the sub-command you want with up/down on the directional buttons and confirm with the C button.
+
+[Sub-command list]
+Options
+Base launch
+Command
+Abort
+
+Options
+Displays the Options command. See page 21 for details
+
+Base Launch (some maps cannot use this)
+Sorties air units waiting at the base.
+
+1. Selecting this command displays the base selection screen.
+
+Pg. 18
+2. Select a base with up/down on the directional buttons and confirm with the C button. Upon confirming, the screen changes to the air-unit selection screen.
+*When no air units have been launched, launch-status data is not displayed.
+
+How to Read Launch Status
+△: Time required to sortie
+▽: Time required to return
+Types of Air Units
+Air units come in fighters and bombers, and what they can attack differs.
+Fighter: kaiju only.
+Bomber: kaiju and structures.
+*Bases are either fighter-only or bomber-only.
+
+3. Select an air unit with up/down on the directional buttons and confirm with the C button; the screen changes to the selected air unit's status screen.
+
+(Left menu)
+Murakumo Air Base
+Aircraft Carrier Yūgiri
+Shigure Air Base
+EXIT
+(Right)
+Launch Status
+1 F-16 ▲00:10
+2 F-16 ▲00:20
+3 F-15 ▲05:25
+(Caption)
+Base Selection Screen
+
+Unit                          	Standby
+
+F-15				
+Type		Fighter		F-15
+Durability	      0		Type		Fighter
+Ammo		     10		Durability	      0
+				Ammo		     10
+F-16
+Type		Fighter		F-16
+Durability	      0		Type		Fighter
+Ammo		     10		Durability	      0
+				Ammo		     10
+
+(Caption)
+Air Unit Selection Screen
+
+Pg. 19
+Using the Sub-Commands
+
+4. On the air unit status screen, select "Sortie" with the directional buttons and confirm with the C button; the screen changes to the game screen.
+*If you select "Abort" on a sortied air unit, you can have it abort its operation and return.
+
+5. When the screen changes to the game screen and the message "Select a target" appears, move the cursor to the kaiju unit you want to attack and confirm with the C button.
+
+6. When the message "Are you sure?" appears, select "Confirm" and confirm with the C button to sortie.
+*Launched air units automatically return when their attack ends. Once an air unit has sortied, it cannot be used again until its ammo count recovers.
+
+Picture 1
+F-15 Fighter			PLU
+		Attack Power	Range
+	vs Ground	 35	 1
+	vs Air	 	 45	 1
+	ST 	        ---	 -
+	      Defense	  0
+Sortie	     Accuracy	 75
+Abort		Speed	128
+
+Durability/		Ammo/
+
+(caption)
+Air Unit Status Screen
+
+Picture 2
+Base launch
+
+
+Select a target
+
+Pg. 20
+Using the Sub-Commands
+
+Command
+Gives orders to all PLU units. Selecting this command displays the following commands:
+
+All Out / Standard / Conserve: (Auto)
+Pressing any of them makes all PLU units act automatically according to that order. To cancel the order, select "Command" again and choose "Manual."
+
+*While an order is in effect, giving an order to an individual unit makes only that unit manual.
+
+Manual
+Selecting this command stops time, and the player can give instructions to each unit without worrying about enemy actions. When finished, select "Orders Complete" shown on screen and confirm with the C button; time starts moving again.
+
+Abort
+Abandons the map in progress. Abandoning returns you to the mode select screen.
+
+Picture:
+Command
+All Out
+Standard
+Conserve
+Manual
+
+Pg. 21
+Using the Options Command
+
+On the game screen, selecting the Options sub-command displays the Options commands. Select with up/down on the directional buttons and confirm with the C button.
+
+[Menu]
+Load
+System
+Unit
+Victory Conditions
+MAP
+EXIT
+
+Load
+Displays loadable data. The data names are the names of the next map to proceed to. Select with up/down on the directional buttons and confirm with the C button; the selected data is loaded.
+
+About Saving
+In this game's Story Mode, you can save your game progress when you clear a map (Map Mode cannot be saved). Select the save location with up/down on the directional buttons and confirm with the C button; the selected data is saved.
+
+[Image]
+Load
+Harumi - Messenger from Infant Island -　MAP/NO02
+(×3)
+
+*If you save new data to a slot where data is already saved, the previous data is erased.
+
+Pg. 22
+Using the Options Command
+
+System
+Selecting it displays the following commands. Select with up/down on the directional buttons and change with left/right.
+Control: Change the button configuration for the controls.
+Sound: Switch audio output (mono/stereo), and set BGM and SE ON/OFF.
+Game Speed: Switch between two levels, LEVEL1 (fast) and LEVEL2 (slow).
+
+Unit
+You can view a list of all units present on the map. The list is sorted by PLU, NPU, ENU. Select any unit you like and confirm with the C button to view its status screen.
+
+Victory Conditions
+You can view the clear conditions and game-over conditions for the map currently in progress.
+
+MAP
+You can view a list of cleared maps.
+
+EXIT
+Returns to the game screen.
+
+[Image]
+MAP
+Osaka
+Harumi
+Harumi　MAP/NO02
+
+Pg. 23
+How to Read the Status Screen
+
+Selecting the Unit command in the Options commands (page 21) displays the status screen, where you can view the abilities and status of PLU, NPU, and ENU units.
+
+[Image]
+61 Tank				PLU
+		Attack Power	Range
+	vs Ground	 40	 4
+	vs Air	        ---	 -
+	ST              ---	 -
+		Defense	 16
+  Commander    Accuracy	 90
+   Tokuma	  Speed	  8
+
+Durability/		Ammo/
+      300                     10
+
+[Legend]
+1 Unit name → Type 61 Tank
+2 Unit category → PLU
+3 Anti-ground attack power and its effective range → the ground range "4"
+4 Anti-air attack power and its effective range → the air range "-"
+5 Status attack power (paralysis, etc.) and its effective range → the ST range "-"
+6 Unit defense → 16
+7 Unit attack accuracy → 90
+8 Unit movement speed → 8
+9 Unit durability → 300
+10 Unit ammo (for kaiju, remaining energy) → 10
+
+The following apply to PLU and NPU units only
+11 Unit type → Tank
+12 That unit's commander → Commander Tokuma
+
+Attack Power (Att)
+Range (Ran)
+vs Ground (Gro)
+vs Air (Ant)
+Defense (Def)
+Accuracy (Acc)
+Speed (Spe)
+Durability (Durab)
+Ammo (ammo)
+
+Pg. 24
+Introducing the Kaiju
+
+Introducing the main kaiju.
+
+Godzilla
+A survivor of the Jurassic dinosaurs that grew gigantic under the influence of the hydrogen bomb tests at Bikini Atoll. The radioactive flame it breathes from its mouth has terrible power. Its temperament is ferocious; when it spots another kaiju, it attacks without mercy.
+
+Anguirus
+A Jurassic Ankylosaurus that grew gigantic after being exposed to radiation from the hydrogen bomb tests. Its temperament is extremely aggressive; it immediately begins attacking anything hostile.
+
+Mothra
+An ancient kaiju that guards the islanders of Infant Island, an isolated island in the South Seas. Its temperament is gentle, but it attacks without mercy anything that harms what it protects. Its large wings generate gusts of wind, and it fires a mysterious beam from its antennae.
+
+Pg. 25
+King Ghidorah
+A tyrant said to have once destroyed the civilization of Venus. The gravity beam it breathes from its mouth pulverizes everything, and the shockwaves it generates from its wings mow down all things. To defeat this kaiju, too mighty, there is no way but to hurl other kaiju at it.
+
+Mechagodzilla
+An invincible, all-purpose combat machine built by the super-technology of the Black Hole Planet 3 aliens, who plot the conquest of Earth. Its powerful Space Titanium armor doesn't budge under minor attacks.
+
+Biollante
+A biotechnology kaiju born from the fusion of Godzilla's, a rose's, and human cells. It looks extremely ferocious, but at the genetic level a human heart seems to remain, and it tends to attack those hostile to humanity.
+
+Battra (Larva)
+It loathes everything that disturbs the harmony of the Earth. It once destroyed Infant Island and was sealed in the northern sea by Mothra, but it has revived to restore the Earth's biological balance, which has been thrown off by recent environmental destruction.
+
+Pg. 26
+Introducing the Weapons
+
+Introducing the main weapons.
+
+Type 74 Tank
+Deployed to G-Force ground units to support the Maser Tank corps. Equipped with a 105mm cannon.
+
+Maser Tank
+The core of the anti-kaiju ground weapon that amplifies and fires meson neutrinos. Since its power is weak on its own, it is best to operate in groups and surround the target to attack.
+
+Repair Vehicle
+A backup vehicle for maintaining ground tank units. By placing it adjacent to a damaged unit, it restores that unit's durability.
+
+Pg. 27
+Supply Vehicle
+A backup vehicle for resupplying ammunition to ground tank units. By placing it adjacent to a unit whose ammo count has decreased, it restores that unit's ammo count.
+
+Radar-Equipped Vehicle
+A backup vehicle for boosting the attack power of ground tank units. By placing it adjacent to a unit, it boosts that unit's attack power while adjacent.
+
+Super X
+A city-defense fortress against Godzilla, developed by the anti-kaiju intercept organization. The cadmium shells it carries are said to be able to seal Godzilla's movements.
+
+Mechagodzilla
+An ultimate combat machine completed by the UN G-Countermeasure Center after thoroughly studying past Godzilla data. It has ability equal to Godzilla's and is the trump card of the anti-Godzilla weapons.
+
+Pg. 28
+Introducing the Characters
+
+Introducing the main characters.
+
+Commander Shoma
+G-Force, age 26. The protagonist of this game, the player's avatar. Though young, his calm, composed command is expected to have a bright future. Director Tōgō and Miyata (commander of the special weapons unit) are his seniors from the training school.
+
+Commander Gōda
+G-Force, age 33. Rather than thinking things over, he prefers to resolve things all at once by forceful means. The player's rival in the early game.
+
+Director Tōgō
+G-Force, age 44. Directly under Director Henmi of the UN G-Countermeasure Center, he commands all G-Force units. Formerly of the Ground Self-Defense Force.
+
+Dr. Takeuchi
+UN G-Countermeasure Center, age 36. An authority on robotics. The leading figure in anti-kaiju weapon development, having developed numerous anti-G weapons.
+
+X Aliens
+They plot the military subjugation of Earth. They possess terrible scientific power, and are said to be able to control even the tyrant King Ghidorah at will.
+
+Pg. 29
+Strategy Guide
+
+I'm Miyata, commander of the G-Force special weapons unit. From here I'll give you advice on tactical command. I hope you'll find it useful.
+
+Standard Techniques
+
+⬤ Make kaiju fight each other
+The beasts have powerful destructive force. Even if you attack these kaiju head-on, you'll be counterattacked immediately and take heavy damage. So when another kaiju is present, it's best to make the kaiju fight each other. Keep your attacks on a kaiju to just enough to draw its attention, and lure it toward the other kaiju. Keep losses to a minimum and lead the operation to victory.
+
+⬤ Destroy obstacles with bombers
+When attacking a kaiju, buildings may become obstacles to your attack. In such cases, it's good to destroy them with the bombers from the "Base launch" sub-command.
+
+Pg. 30
+Strategy Guide
+
+⬤ Recover units quickly with support units
+It could be said that fine-grained support holds the key to an operation's success. If you want to lead an operation to success, use the support units — Repair Vehicle, Supply Vehicle, Radar-Equipped Vehicle — and support frequently. Especially when attacked by a kaiju, it's important to repair quickly with the Repair Vehicle's support command. Also, support units are vulnerable to attack, so it's best to keep them away from kaiju as much as possible.
+
+Advanced Techniques
+
+⬤ When you're really struggling
+When your own forces are really struggling, it's good to turn OFF the NPU's "Aid." The support units should then support only your own forces (PLU).
+
+⬤ Make use of the Command sub-command
+Operation requires quick judgment and swift action. For an inexperienced one like you, commanding all units during an operation may still be difficult. In such cases, it's good to give automatic orders with the "Command" sub-command and leave it to each unit's judgment. Also, this automatic order — if during execution you select a unit and give it a command, you can return only the unit you gave the order to back to manual. Make good use of it.
+
+That is my advice. Our nation's fate rests on you. I pray for the operation's success!
+
+Pg. 32 (back cover)
+Godzilla
+Archipelago Shock TM
+
+©1995 Toho / Toho Pictures
+©SEGA ENTERPRISES, LTD. 1995
+JASRAC Japan Society for Rights of Authors, Composers and Publishers · (Video) No. 952729
+GS-9050　672-2838
+Sega Enterprises, Ltd.
