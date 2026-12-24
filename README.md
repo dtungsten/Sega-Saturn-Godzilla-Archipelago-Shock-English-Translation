@@ -5,3 +5,5 @@ How to apply: Use Sega Saturn Patcher to apply this patch to a clean copy of the
 Verify: SHA256 of GODZILLA_1.0.0.ssp - aba281f7037a3aada002f6b649774e3b523b14d7bd4f6a09e760caa74b00efc0. See manifest.txt to verify the patched files.
 
 Source: requires the original Japanese Saturn disc (GS-9050). Patches only; no copyrighted game files are included.
+
+Thanks to: VideoGameEsoterica for suggesting the idea. AutisticActuary for source material research assistance. Another unnamed individual.  Anyone else I forogot.
