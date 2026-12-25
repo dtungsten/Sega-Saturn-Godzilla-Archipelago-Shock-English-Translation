@@ -12,11 +12,11 @@ In 1952, something strange happened on Otojima, a small island in the Pacific Oc
 
 2
 00:00:13.00 --> 00:00:21.00
-A survey team was dispatched to the site at the request of the government; however, tales of a legendary
+The government dispatched a survey team to the site. They learned from the native folklore
 
 3
 00:00:22.00 --> 00:00:30.00
-monster called Gojira existing on this island have been passed down from ancient times to this day.
+that had been passed down for generations about a giant monster called Gojira on this island.
 
 4
 00:00:31.00 --> 00:00:39.00
@@ -28,7 +28,7 @@ such that the scars of terror that the monster had left behind could be seen all
 
 6
 00:00:49.00 --> 00:00:57.00
-The previous year, a hydrogen bomb test had been carried out at Bikini Atoll, the island's neighboring waters.
+The previous year, a hydrogen bomb test had been carried out nearby at Bikini Atoll
 
 7
 00:00:58.00 --> 00:01:06.00
@@ -56,7 +56,7 @@ The government's disaster response headquarters requests the Self Defense Forces
 
 13
 00:01:52.00 --> 00:02:00.00
-In order to defeat Godzilla, they launched an all-out attack on Godzilla.
+In order to defeat Godzilla, they launched an all-out attack on the monster.
 
 14
 00:02:01.00 --> 00:02:09.00
@@ -68,7 +68,7 @@ Meanwhile, Dr. Serizawa accidentally invented the terrifying Oxygen Destroyer, w
 
 16
 00:02:19.00 --> 00:02:27.00
-deadly weapon. Dr. Serizawa was tormented by the destructiveness of his invention. He was persuaded by
+devastating weapon. Dr. Serizawa was tormented by the destructiveness of his invention. He was persuaded by
 
 17
 00:02:28.00 --> 00:02:36.00
@@ -84,15 +84,15 @@ Destroyer's basic structure remained sealed in eternal darkness along with Dr. S
 
 20
 00:02:55.00 --> 00:03:03.00
-But the threat of Godzilla had not gone away... Indeed, as Dr. Yamane pointed out before his death, there
+But the threat of Godzilla had not gone away... Indeed, as Dr. Yamane pointed out before his death,
 
 21
 00:03:04.00 --> 00:03:12.00
-were other Godzillas, just as he had said before. Now, a new horror is spreading through Japan.
+there were other Godzillas. Now, a new horror is spreading through Japan.
 
 22
 00:03:13.00 --> 00:03:21.00
-A pitch-black darkness is about to engulf the Japanese archipelago...
+A pitch-black darkness is about to shock the Japanese archipelago...
 
 ---
 
