@@ -25,6 +25,8 @@ Requires the original Japanese Saturn disc (GS-9050). Patches only; no copyright
 - `CONTRIBUTING.md` — how to add a new language (Greek/Russian render with no new glyphs; accented Latin and CJK need glyph work).
 - `VIDEO_SCRIPT.md`, `ENDING_SCRIPT.md` — the intro and ending video scripts.
 - `Godzilla manual English.txt` — the translated manual text.
+- `KNOWN_ISSUES.md` — the known-rough list (truncated text, untimed ending).
+- `PLAYTEST.md` — the playtest call, if you want to help test.
 - `tools/` — the scripts that build the patch.
 
 ## Building from source
