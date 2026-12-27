@@ -66,7 +66,7 @@ Copy each `*_en.BIN` / `*_inplace.BIN` / `*_final*.BIN` to `disc_patch/<TARGET>`
 | SMAP21_en.BIN | SMAP21.BIN |
 | SMAP22_en.BIN | SMAP22.BIN |
 
-## WUxx_DAT (unit-list names — NEW, not yet in disc_patch)
+## WUxx_DAT (unit-list names — in disc_patch)
 
 | source | target |
 |---|---|
@@ -95,9 +95,9 @@ Copy each `*_en.BIN` / `*_inplace.BIN` / `*_final*.BIN` to `disc_patch/<TARGET>`
 | WU26_DAT_en.BIN | WU26_DAT.BIN |
 | WU27_DAT_en.BIN | WU27_DAT.BIN |
 
-WU10_DAT.BIN (スペトリオット) → WU10_DAT_en.BIN = SPETRIOT. WU17/WU18/WU21 have no _en (already ASCII F-15/F-16, or no name).
+WU10_DAT.BIN (スペトリオット) → WU10_DAT_en.BIN = **SPETRIOT** (decided; translated and in disc_patch/WU10_DAT.BIN). WU17/WU18/WU21 have no _en (already ASCII F-15/F-16, or no name).
 
-## MUxx_DAT (monster names — NEW, not yet in disc_patch)
+## MUxx_DAT (monster names — in disc_patch)
 
 | source | target |
 |---|---|

@@ -99,6 +99,8 @@ python3 inject_text.py GAM.BIN source_text.tsv GAM_translated.BIN
 | `opo_tool.py extract OPO.BIN outdir` | Dump every stream to an indexed PNG + `manifest.json` (pixel value == palette index, so edits are byte-exact). |
 | `opo_tool.py insert OPO.BIN edited.png out.BIN --offset 0x103f0` | Re-encode with a DP-optimal RLE encoder and splice back at the stream's original offset. Refuses if the image overflows its span. |
 | `translate_opo.py` | Renders the English mission names into `opo_en/` (condensed to fit the fixed width, tallest height that fits the span). |
+| `build_opo_widen.py` | Widens the OPO mission-name sprites that the fixed-width render couldn't fit: re-renders the name at a wider sprite width, grows the RLE stream, shifts the sprite table, and repacks the container. |
+| `repack_titles.py` | Re-renders the OPO place-name title sprites (Harumi, Osaka, … Tokyo) into the container at their original offsets. |
 | `build_stso_inplace.py` | Rebuilds `STSO.BIN` with the menu streams replaced in place (no offset changes). Reads `menu_en2/`, `titles_en/`, `misc_en/`. |
 | `translate_syso.py` | Translates `SYSO.BIN` text sprites (streams 04–17). |
 | `translate_gvro12.py` | Translates `GVRO.BIN` stream 12. |
