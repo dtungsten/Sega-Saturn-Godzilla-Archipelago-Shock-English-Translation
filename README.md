@@ -17,7 +17,7 @@ Requires the original Japanese Saturn disc (GS-9050). Patches only; no copyright
 ## Repo contents
 
 - `GODZILLA_0.11.2.ssp` — current patch (Sega Saturn Patcher format), same bytes as the `v1.0.0` release asset `GODZILLA_1.0.0.ssp`.
-- Releases: `v1.0.0` (`GODZILLA_1.0.0.ssp`), `v0.11.1`, `v0.11.0`, `v0.10.0`, `v0.8.0`.
+- Releases: `v1.0.0` (`GODZILLA_1.0.0.ssp`, plus `Godzilla_Manual_English.txt`, `VIDEO_SCRIPT.md`, `ENDING_SCRIPT.md` attached as separate files), `v0.11.1`, `v0.11.0`, `v0.10.0`, `v0.8.0`.
 - `GODZILLA_0.11.1.ssp`, `GODZILLA_0.11.0.ssp`, `GODZILLA_0.10.0.ssp`, `GODZILLA.ssp` — earlier versions, kept for reference.
 - `manifest.txt` — MD5 of every patched file in the disc image.
 - `MANIFEST.md` — the full translation ledger: every file touched, what was changed, and the current sync status.
