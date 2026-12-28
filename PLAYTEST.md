@@ -1,7 +1,5 @@
 # Playtest call
 
----
-
 **Godzilla: Archipelago Shock — English translation, v1.0.0, needs playtesters.**
 
 The patch is out and the game should play end to end. I've played it myself, but one person is not a playtest. I'm looking for people to run a full campaign and tell me what's broken.
