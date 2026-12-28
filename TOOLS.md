@@ -218,4 +218,4 @@ place names still truncate the same way English does.
 `MANIFEST.md` is the authoritative install map and sync status. In short:
 GAM, STSO, OPO, GVRO, SYSO, plus MPxx / SMAPxx / WUxx / MUxx are translated
 and in `disc_patch/`. The remaining known rough edges are the tight menu and
-unit-card slots (Session 5 territory) and a playtest pass (Session 2).
+unit-card slots and a playtest pass.
