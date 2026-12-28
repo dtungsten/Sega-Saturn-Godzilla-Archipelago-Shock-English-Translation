@@ -98,7 +98,7 @@ A pitch-black darkness is about to shock the Japanese archipelago...
 
 ## ENDING MOVIE
 
-(Untimed narration — see `ENDING_SCRIPT.md` for the Japanese source and full translation.)
+(Untimed narration — see `ENDING_SCRIPT.md` for the full translation.)
 
 And so Godzilla became a being that would never return.
 Godzilla Junior — later investigation confirmed its survival, and it reportedly left the ravaged Tokyo and departed for the Pacific.
