@@ -1,7 +1,5 @@
 # Playtest call
 
-Draft post for recruiting testers. Paste wherever the patch is being discussed.
-
 ---
 
 **Godzilla: Archipelago Shock — English translation, v1.0.0, needs playtesters.**
