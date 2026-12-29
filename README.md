@@ -44,4 +44,4 @@ See `TOOLS.md` for the full walkthrough and the hard constraints (fixed footprin
 
 ## Thanks to
 
-VideoGameEsoterica for suggesting the idea. AutisticActuary for source material research assistance. Another unnamed individual. Anyone else I forgot.
+VideoGameEsoterica for suggesting the idea. Mark Fox and AutisticActuary for source material research assistance. Another unnamed individual. Anyone else I forgot.
