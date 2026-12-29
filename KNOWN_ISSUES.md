@@ -12,6 +12,10 @@ The game's text fields have fixed character budgets, and the English runs longer
 
 Some of the text sprites aren't very pretty. They're legible; they could use work.
 
+## Font descenders
+
+The game's font is a 12×12 1bpp atlas (`KANJI.BIN`, 4468 glyphs). Latin lowercase sits on a baseline at row 10, leaving exactly one pixel row below it, so the descenders on `g`, `j`, `p`, `q`, `y` (and the tail of `Q`) are one-pixel stubs. This is the original font's design, not a translation artifact — the cell has no room for a real descender. Fixing it would mean redrawing the whole Latin glyph set smaller (moving the baseline up so descenders fit inside the 12 px) and changing how the game lays out text to match. A whole-character-set job, not a patch.
+
 ## Video subtitles
 
 - The **intro** is timed (SRT).
