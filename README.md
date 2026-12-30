@@ -1,6 +1,6 @@
 # Godzilla: Archipelago Shock — English Translation
 
-Translation note: This patch was produced with the assistance of AI, including Rhodes (askrhodes.com), ChatGPT, possibly Claude, and Google Lens. AI was used for translation drafts and technical work; the Japanese-to-English translation was drafted by the AI and reviewed by a non-fluent human for sense, consistency, and English quality. It has not been independently verified by a fluent Japanese speaker - corrections are welcome. Only the intro video in VIDEO_SCRIPT.md has been reviewed by a Japanese speaker.
+Translation note: This patch was produced with the assistance of AI, including Rhodes (askrhodes.com), ChatGPT, Gemini for reverse image search and Google Lens, and possibly Claude for additional research. AI was used for translation drafts and technical work; the Japanese-to-English translation was drafted by the AI and reviewed by a non-fluent human for sense, consistency, and English quality. It has not been independently verified by a fluent Japanese speaker - corrections are welcome. Only the intro video in VIDEO_SCRIPT.md has been reviewed by a Japanese speaker.
 
 ## How to apply
 
@@ -44,4 +44,4 @@ See `TOOLS.md` for the full walkthrough and the hard constraints (fixed footprin
 
 ## Thanks to
 
-VideoGameEsoterica for suggesting the idea. Mark Fox and AutisticActuary for source material research assistance. Another unnamed individual. Anyone else I forgot.
+VideoGameEsoterica for suggesting the idea. Mark Fox, AutisticActuary, ChatGPT, and Gemini revers image search for source material research assistance. Another unnamed individual for translation help, and anything else I forgot.
