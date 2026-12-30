@@ -44,4 +44,4 @@ See `TOOLS.md` for the full walkthrough and the hard constraints (fixed footprin
 
 ## Thanks to
 
-VideoGameEsoterica for suggesting the idea. Mark Fox, AutisticActuary, ChatGPT, and Gemini revers image search for source material research assistance. Another unnamed individual for translation help, and anything else I forgot.
+VideoGameEsoterica for suggesting the idea. Mark Fox, AutisticActuary, ChatGPT, and Gemini reverse image search for source material research assistance. Another unnamed individual for translation help, and anything else I forgot.
