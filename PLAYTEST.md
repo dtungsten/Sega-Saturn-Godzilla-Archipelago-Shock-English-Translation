@@ -14,6 +14,6 @@ What I don't need: "it's fun" or "seems fine." I believe you. I need the bug lis
 
 Download: https://github.com/dtungsten/Sega-Saturn-Godzilla-Archipelago-Shock-English-Translation/releases/tag/v1.0.0
 
-How to apply: Sega Saturn Patcher, clean copy of the original Japanese disc (GS-9050). Do not apply to an already-patched image. See the README for the SHA256 and `manifest.txt`.
+How to apply: Sega Saturn Patcher, clean copy of the original Japanese disc (GS-9050). Do not apply to an already-patched image. See the README for the SHA256 and `tools/manifest.txt`.
 
 Reply here or open an issue. Thanks.
