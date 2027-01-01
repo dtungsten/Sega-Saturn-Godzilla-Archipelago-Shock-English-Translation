@@ -19,4 +19,4 @@ The game's font is a 12×12 1bpp atlas (`KANJI.BIN`, 4468 glyphs). Latin lowerca
 ## Not a bug
 
 - The patch applies only to a clean copy of the original Japanese disc (GS-9050). Applying it to an already-patched image will fail.
-- The SHA256 in the README is for the `v1.1.0` release asset `GODZILLA_1.0.0.ssp`, which is byte-identical to `GODZILLA_0.11.2.ssp` in the tree.
+- The SHA256 in the README is for the `v1.1.0` release asset `GODZILLA_1.0.0.ssp`, which is byte-identical to `current_release/GODZILLA_1.0.0.ssp` in the tree.
