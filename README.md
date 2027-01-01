@@ -8,7 +8,7 @@ Use Sega Saturn Patcher to apply this patch to a clean copy of the original Godz
 
 ## Verify
 
-SHA256 — `aba281f7037a3aada002f6b649774e3b523b14d7bd4f6a09e760caa74b00efc0`. This is the release asset `GODZILLA_1.0.0.ssp` (release `v1.1.0`), which is byte-identical to `GODZILLA_0.11.2.ssp` in the repo tree. See `manifest.txt` to verify the patched files.
+SHA256 — `aba281f7037a3aada002f6b649774e3b523b14d7bd4f6a09e760caa74b00efc0`. This is the release asset `GODZILLA_1.0.0.ssp` (release `v1.1.0`), which is byte-identical to `GODZILLA_1.0.0.ssp` in the repo tree. See `manifest.txt` to verify the patched files.
 
 ## Source
 
@@ -16,7 +16,7 @@ Requires the original Japanese Saturn disc (GS-9050). Patches only; no copyright
 
 ## Repo contents
 
-- `GODZILLA_0.11.2.ssp` — current patch (Sega Saturn Patcher format), same bytes as the `v1.1.0` release asset `GODZILLA_1.0.0.ssp`.
+- `GODZILLA_1.0.0.ssp` — current patch (Sega Saturn Patcher format), same bytes as the `v1.1.0` release asset `GODZILLA_1.0.0.ssp`.
 - Releases: `v1.1.0` (`GODZILLA_1.0.0.ssp`, plus `Godzilla_Manual_English.txt`, `intro_script.txt`, `ending_script.txt` included in the zip), `v1.0.0` (`GODZILLA_1.0.0.ssp`, plus `Godzilla_Manual_English.txt`, `VIDEO_SCRIPT.md`, `ENDING_SCRIPT.md` attached as separate files), `v0.11.1`, `v0.11.0`, `v0.10.0`, `v0.8.0`.
 - `GODZILLA_0.11.1.ssp`, `GODZILLA_0.11.0.ssp`, `GODZILLA_0.10.0.ssp`, `GODZILLA.ssp` — earlier versions, kept for reference.
 - `manifest.txt` — MD5 of every patched file in the disc image.
