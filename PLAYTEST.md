@@ -1,6 +1,6 @@
 # Playtest call
 
-**Godzilla: Archipelago Shock — English translation, v1.0.0, needs playtesters.**
+**Godzilla: Archipelago Shock — English translation, v1.1.0, needs playtesters.**
 
 The patch is out and the game should play end to end. I've played it myself, but one person is not a playtest. I'm looking for people to run a full campaign and tell me what's broken.
 
@@ -12,7 +12,7 @@ What I need from you:
 
 What I don't need: "it's fun" or "seems fine." I believe you. I need the bug list.
 
-Download: https://github.com/dtungsten/Sega-Saturn-Godzilla-Archipelago-Shock-English-Translation/releases/tag/v1.0.0
+Download: https://github.com/dtungsten/Sega-Saturn-Godzilla-Archipelago-Shock-English-Translation/releases/tag/v1.1.0
 
 How to apply: Sega Saturn Patcher, clean copy of the original Japanese disc (GS-9050). Do not apply to an already-patched image. See the README for the SHA256 and `tools/manifest.txt`.
 
