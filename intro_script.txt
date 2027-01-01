@@ -1,0 +1,15 @@
+# Godzilla Archipelago Shock — Intro Movie Script
+
+English translation of the story intro movie.
+
+## Narration
+
+In 1952, something strange happened on Otojima, a small island in the Pacific Ocean. The government dispatched a survey team to the site. They learned from the native folklore that had been passed down for generations about a giant monster called Gojira on this island. The islanders said the incident was caused by the monster. The devastation on this island was such that the scars of terror that the monster had left behind could be seen all over the place. The previous year, a hydrogen bomb test had been carried out nearby at Bikini Atoll. Dr. Yamane, a top paleontologist, investigated the remains of a creature called a trilobite that lived 2 million years ago, and was exposed to a large amount of radiation in the footprints of a monster on Otojima. It was speculated that the legendary monster on Otojima was likely to be a creature from the Jurassic period, just like the trilobite. It is said that the surviving creatures woke up at this time due to the effects of the previous hydrogen bomb test. The doctor called this monster Godzilla. Godzilla attacks the capital. The government's disaster response headquarters requests the Self Defense Forces be deployed. In order to defeat Godzilla, they launched an all-out attack on the monster. However, the attacks were ineffective against Godzilla, and the capital suffered devastating damage. Meanwhile, Dr. Serizawa accidentally invented the terrifying Oxygen Destroyer, which could be used as a devastating weapon. Dr. Serizawa was tormented by the destructiveness of his invention. He was persuaded by those involved to re-develop the Oxygen Destroyer for use against Godzilla. He insisted on doing it himself. Although the operation was a success, Dr. Serizawa took his own life, and the mystery of the Destroyer's basic structure remained sealed in eternal darkness along with Dr. Serizawa's life. But the threat of Godzilla had not gone away... Indeed, as Dr. Yamane pointed out before his death, there were other Godzillas. Now, a new horror is spreading through Japan. A pitch-black darkness is about to shock the Japanese archipelago...
+
+## On-screen text
+
+Text that appears on screen in the intro movie but is not subtitled in the
+video, documented here instead.
+
+- **0:28–0:29** — newspaper headline: "Survey teams from various countries arrive one after another."
+- **2:11–2:13** — sign: "Serizawa Scientific Research Institute"
