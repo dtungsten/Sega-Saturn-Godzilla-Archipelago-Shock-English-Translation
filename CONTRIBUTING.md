@@ -6,7 +6,7 @@ own disc** with the tools here, translate them, and write them back. Nothing
 you extract needs to be shared, and nothing copyrighted is redistributed by
 this repo.
 
-Read `TOOLS.md` first for the file formats and the full tool list. This file
+Read `tools/TOOLS.md` first for the file formats and the full tool list. This file
 is the practical how-to.
 
 ---
@@ -116,7 +116,7 @@ python3 opo_tool.py insert  OPO.BIN edited.png OPO_translated.BIN --offset 0x103
   victory-screen text sprites.
 
 The sprite tables (which offset/width/height belongs to which sprite) are in
-`GAM.BIN` — OPO at `0x301b8`, STSO at `0x32388`. See `TOOLS.md` §2.2.
+`GAM.BIN` — OPO at `0x301b8`, STSO at `0x32388`. See `tools/TOOLS.md` §2.2.
 
 ---
 
@@ -135,7 +135,7 @@ cards. The options, in increasing effort:
    pixel width.
 
 This is the Session 5 design-note territory; the constraints are in
-`TOOLS.md` §5.
+`tools/TOOLS.md` §5.
 
 ---
 
